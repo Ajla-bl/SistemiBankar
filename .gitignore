@@ -1,0 +1,5 @@
+banka
+*.exe
+*.o
+.vs/
+x64/
